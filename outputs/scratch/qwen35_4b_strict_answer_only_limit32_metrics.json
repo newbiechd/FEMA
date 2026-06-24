@@ -1,0 +1,99 @@
+{
+  "metrics": [
+    {
+      "accuracy": 0.625,
+      "balanced_accuracy": 0.5,
+      "class_f1": {
+        "NO": {
+          "f1": 0.7692307692307693,
+          "support": 20
+        },
+        "YES": {
+          "f1": 0.0,
+          "support": 12
+        }
+      },
+      "disclosure": "D0",
+      "macro_f1": 0.38461538461538464,
+      "mean_confidence": 0.0,
+      "model_id": "Qwen3.5-4B-answer-only",
+      "n": 32,
+      "prediction_distribution": {
+        "NO": 32
+      },
+      "regime": "answer_only_diagnostic"
+    },
+    {
+      "accuracy": 0.5625,
+      "balanced_accuracy": 0.45,
+      "class_f1": {
+        "NO": {
+          "f1": 0.72,
+          "support": 20
+        },
+        "YES": {
+          "f1": 0.0,
+          "support": 12
+        }
+      },
+      "disclosure": "D1",
+      "macro_f1": 0.36,
+      "mean_confidence": 0.0,
+      "model_id": "Qwen3.5-4B-answer-only",
+      "n": 32,
+      "prediction_distribution": {
+        "NO": 30,
+        "YES": 2
+      },
+      "regime": "answer_only_diagnostic"
+    },
+    {
+      "accuracy": 0.6875,
+      "balanced_accuracy": 0.65,
+      "class_f1": {
+        "NO": {
+          "f1": 0.7619047619047619,
+          "support": 20
+        },
+        "YES": {
+          "f1": 0.5454545454545454,
+          "support": 12
+        }
+      },
+      "disclosure": "D2",
+      "macro_f1": 0.6536796536796536,
+      "mean_confidence": 0.0,
+      "model_id": "Qwen3.5-4B-answer-only",
+      "n": 32,
+      "prediction_distribution": {
+        "NO": 22,
+        "YES": 10
+      },
+      "regime": "answer_only_diagnostic"
+    },
+    {
+      "accuracy": 0.65625,
+      "balanced_accuracy": 0.625,
+      "class_f1": {
+        "NO": {
+          "f1": 0.7317073170731707,
+          "support": 20
+        },
+        "YES": {
+          "f1": 0.5217391304347826,
+          "support": 12
+        }
+      },
+      "disclosure": "D3",
+      "macro_f1": 0.6267232237539766,
+      "mean_confidence": 0.0,
+      "model_id": "Qwen3.5-4B-answer-only",
+      "n": 32,
+      "prediction_distribution": {
+        "NO": 21,
+        "YES": 11
+      },
+      "regime": "answer_only_diagnostic"
+    }
+  ]
+}

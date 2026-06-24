@@ -1,0 +1,22 @@
+[
+  {
+    "id": "D0",
+    "name": "Minimal",
+    "description": "Minimal demographics such as age, gender, and region."
+  },
+  {
+    "id": "D1",
+    "name": "Demographic + socioeconomic",
+    "description": "Adds income, education, housing, and household structure."
+  },
+  {
+    "id": "D2",
+    "name": "Risk + resources",
+    "description": "Adds disaster exposure, risk perception, insurance, transport, and preparedness resources."
+  },
+  {
+    "id": "D3",
+    "name": "Full profile",
+    "description": "All observable variables except the target answer."
+  }
+]

@@ -1,0 +1,9 @@
+[project]
+name = "fema-llm-experiment"
+version = "0.1.0"
+description = "Runnable scaffold for FEMA disaster-preparedness LLM survey simulation experiments."
+requires-python = ">=3.10"
+dependencies = []
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]

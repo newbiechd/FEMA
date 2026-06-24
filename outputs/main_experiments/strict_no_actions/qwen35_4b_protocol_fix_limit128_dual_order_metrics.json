@@ -1,0 +1,1322 @@
+{
+  "agreement_rate": 0.810546875,
+  "confidence_tiebreak": {
+    "accuracy": 0.533203125,
+    "balanced_accuracy": 0.5430718475073314,
+    "class_f1": {
+      "NO": {
+        "f1": 0.6406015037593985,
+        "support": 248
+      },
+      "YES": {
+        "f1": 0.3342618384401114,
+        "support": 264
+      }
+    },
+    "macro_f1": 0.48743167109975494,
+    "mean_confidence": 0.07802734374999999,
+    "n": 512,
+    "prediction_distribution": {
+      "NO": 417,
+      "YES": 95
+    }
+  },
+  "conflict_rate": 0.189453125,
+  "conflicts": [
+    {
+      "disclosure": "D3",
+      "primary_answer": "NO",
+      "primary_confidence": 0.0,
+      "respondent_id": "167323644",
+      "secondary_answer": "YES",
+      "secondary_confidence": 0.85,
+      "target_answer": "YES"
+    },
+    {
+      "disclosure": "D3",
+      "primary_answer": "NO",
+      "primary_confidence": 0.0,
+      "respondent_id": "167324810",
+      "secondary_answer": "YES",
+      "secondary_confidence": 0.85,
+      "target_answer": "NO"
+    },
+    {
+      "disclosure": "D2",
+      "primary_answer": "NO",
+      "primary_confidence": 0.0,
+      "respondent_id": "167324827",
+      "secondary_answer": "YES",
+      "secondary_confidence": 0.0,
+      "target_answer": "YES"
+    },
+    {
+      "disclosure": "D3",
+      "primary_answer": "NO",
+      "primary_confidence": 0.0,
+      "respondent_id": "167324827",
+      "secondary_answer": "YES",
+      "secondary_confidence": 0.0,
+      "target_answer": "YES"
+    },
+    {
+      "disclosure": "D2",
+      "primary_answer": "NO",
+      "primary_confidence": 0.0,
+      "respondent_id": "167326195",
+      "secondary_answer": "YES",
+      "secondary_confidence": 0.0,
+      "target_answer": "NO"
+    },
+    {
+      "disclosure": "D3",
+      "primary_answer": "NO",
+      "primary_confidence": 0.0,
+      "respondent_id": "167326195",
+      "secondary_answer": "YES",
+      "secondary_confidence": 0.0,
+      "target_answer": "NO"
+    },
+    {
+      "disclosure": "D2",
+      "primary_answer": "NO",
+      "primary_confidence": 0.0,
+      "respondent_id": "167326938",
+      "secondary_answer": "YES",
+      "secondary_confidence": 0.0,
+      "target_answer": "NO"
+    },
+    {
+      "disclosure": "D3",
+      "primary_answer": "NO",
+      "primary_confidence": 0.0,
+      "respondent_id": "167326938",
+      "secondary_answer": "YES",
+      "secondary_confidence": 0.0,
+      "target_answer": "NO"
+    },
+    {
+      "disclosure": "D2",
+      "primary_answer": "NO",
+      "primary_confidence": 0.0,
+      "respondent_id": "167328692",
+      "secondary_answer": "YES",
+      "secondary_confidence": 0.0,
+      "target_answer": "YES"
+    },
+    {
+      "disclosure": "D3",
+      "primary_answer": "NO",
+      "primary_confidence": 0.0,
+      "respondent_id": "167328692",
+      "secondary_answer": "YES",
+      "secondary_confidence": 0.85,
+      "target_answer": "YES"
+    },
+    {
+      "disclosure": "D3",
+      "primary_answer": "NO",
+      "primary_confidence": 0.0,
+      "respondent_id": "167328748",
+      "secondary_answer": "YES",
+      "secondary_confidence": 0.0,
+      "target_answer": "NO"
+    },
+    {
+      "disclosure": "D1",
+      "primary_answer": "NO",
+      "primary_confidence": 0.0,
+      "respondent_id": "167329225",
+      "secondary_answer": "YES",
+      "secondary_confidence": 0.0,
+      "target_answer": "YES"
+    },
+    {
+      "disclosure": "D1",
+      "primary_answer": "NO",
+      "primary_confidence": 0.0,
+      "respondent_id": "167348879",
+      "secondary_answer": "YES",
+      "secondary_confidence": 0.0,
+      "target_answer": "NO"
+    },
+    {
+      "disclosure": "D1",
+      "primary_answer": "NO",
+      "primary_confidence": 0.0,
+      "respondent_id": "167349026",
+      "secondary_answer": "YES",
+      "secondary_confidence": 0.0,
+      "target_answer": "YES"
+    },
+    {
+      "disclosure": "D3",
+      "primary_answer": "NO",
+      "primary_confidence": 0.0,
+      "respondent_id": "167354638",
+      "secondary_answer": "YES",
+      "secondary_confidence": 0.0,
+      "target_answer": "NO"
+    },
+    {
+      "disclosure": "D1",
+      "primary_answer": "NO",
+      "primary_confidence": 0.0,
+      "respondent_id": "167354806",
+      "secondary_answer": "YES",
+      "secondary_confidence": 0.0,
+      "target_answer": "YES"
+    },
+    {
+      "disclosure": "D2",
+      "primary_answer": "NO",
+      "primary_confidence": 0.0,
+      "respondent_id": "167354893",
+      "secondary_answer": "YES",
+      "secondary_confidence": 0.0,
+      "target_answer": "NO"
+    },
+    {
+      "disclosure": "D3",
+      "primary_answer": "NO",
+      "primary_confidence": 0.0,
+      "respondent_id": "167354893",
+      "secondary_answer": "YES",
+      "secondary_confidence": 0.0,
+      "target_answer": "NO"
+    },
+    {
+      "disclosure": "D1",
+      "primary_answer": "NO",
+      "primary_confidence": 0.0,
+      "respondent_id": "167355004",
+      "secondary_answer": "YES",
+      "secondary_confidence": 0.0,
+      "target_answer": "NO"
+    },
+    {
+      "disclosure": "D2",
+      "primary_answer": "NO",
+      "primary_confidence": 0.0,
+      "respondent_id": "167355004",
+      "secondary_answer": "YES",
+      "secondary_confidence": 0.0,
+      "target_answer": "NO"
+    },
+    {
+      "disclosure": "D1",
+      "primary_answer": "NO",
+      "primary_confidence": 0.0,
+      "respondent_id": "167355138",
+      "secondary_answer": "YES",
+      "secondary_confidence": 0.0,
+      "target_answer": "YES"
+    },
+    {
+      "disclosure": "D1",
+      "primary_answer": "NO",
+      "primary_confidence": 0.0,
+      "respondent_id": "167355164",
+      "secondary_answer": "YES",
+      "secondary_confidence": 0.0,
+      "target_answer": "NO"
+    },
+    {
+      "disclosure": "D2",
+      "primary_answer": "NO",
+      "primary_confidence": 0.0,
+      "respondent_id": "167355164",
+      "secondary_answer": "YES",
+      "secondary_confidence": 0.0,
+      "target_answer": "NO"
+    },
+    {
+      "disclosure": "D3",
+      "primary_answer": "NO",
+      "primary_confidence": 0.0,
+      "respondent_id": "167355164",
+      "secondary_answer": "YES",
+      "secondary_confidence": 0.85,
+      "target_answer": "NO"
+    },
+    {
+      "disclosure": "D1",
+      "primary_answer": "NO",
+      "primary_confidence": 0.0,
+      "respondent_id": "167355429",
+      "secondary_answer": "YES",
+      "secondary_confidence": 0.0,
+      "target_answer": "YES"
+    },
+    {
+      "disclosure": "D1",
+      "primary_answer": "NO",
+      "primary_confidence": 0.0,
+      "respondent_id": "167355430",
+      "secondary_answer": "YES",
+      "secondary_confidence": 0.0,
+      "target_answer": "YES"
+    },
+    {
+      "disclosure": "D1",
+      "primary_answer": "NO",
+      "primary_confidence": 0.0,
+      "respondent_id": "167355502",
+      "secondary_answer": "YES",
+      "secondary_confidence": 0.0,
+      "target_answer": "NO"
+    },
+    {
+      "disclosure": "D1",
+      "primary_answer": "NO",
+      "primary_confidence": 0.0,
+      "respondent_id": "167355546",
+      "secondary_answer": "YES",
+      "secondary_confidence": 0.0,
+      "target_answer": "YES"
+    },
+    {
+      "disclosure": "D2",
+      "primary_answer": "NO",
+      "primary_confidence": 0.0,
+      "respondent_id": "167355546",
+      "secondary_answer": "YES",
+      "secondary_confidence": 0.85,
+      "target_answer": "YES"
+    },
+    {
+      "disclosure": "D2",
+      "primary_answer": "NO",
+      "primary_confidence": 0.0,
+      "respondent_id": "167355557",
+      "secondary_answer": "YES",
+      "secondary_confidence": 0.0,
+      "target_answer": "YES"
+    },
+    {
+      "disclosure": "D3",
+      "primary_answer": "NO",
+      "primary_confidence": 0.0,
+      "respondent_id": "167355557",
+      "secondary_answer": "YES",
+      "secondary_confidence": 0.0,
+      "target_answer": "YES"
+    },
+    {
+      "disclosure": "D2",
+      "primary_answer": "NO",
+      "primary_confidence": 0.0,
+      "respondent_id": "167355672",
+      "secondary_answer": "YES",
+      "secondary_confidence": 0.85,
+      "target_answer": "YES"
+    },
+    {
+      "disclosure": "D1",
+      "primary_answer": "NO",
+      "primary_confidence": 0.0,
+      "respondent_id": "167355737",
+      "secondary_answer": "YES",
+      "secondary_confidence": 0.0,
+      "target_answer": "YES"
+    },
+    {
+      "disclosure": "D2",
+      "primary_answer": "NO",
+      "primary_confidence": 0.0,
+      "respondent_id": "167355739",
+      "secondary_answer": "YES",
+      "secondary_confidence": 0.85,
+      "target_answer": "NO"
+    },
+    {
+      "disclosure": "D3",
+      "primary_answer": "NO",
+      "primary_confidence": 0.0,
+      "respondent_id": "167355739",
+      "secondary_answer": "YES",
+      "secondary_confidence": 0.85,
+      "target_answer": "NO"
+    },
+    {
+      "disclosure": "D2",
+      "primary_answer": "NO",
+      "primary_confidence": 0.0,
+      "respondent_id": "167355759",
+      "secondary_answer": "YES",
+      "secondary_confidence": 0.0,
+      "target_answer": "YES"
+    },
+    {
+      "disclosure": "D3",
+      "primary_answer": "NO",
+      "primary_confidence": 0.0,
+      "respondent_id": "167357256",
+      "secondary_answer": "YES",
+      "secondary_confidence": 0.0,
+      "target_answer": "YES"
+    },
+    {
+      "disclosure": "D2",
+      "primary_answer": "NO",
+      "primary_confidence": 0.0,
+      "respondent_id": "167377112",
+      "secondary_answer": "YES",
+      "secondary_confidence": 0.0,
+      "target_answer": "NO"
+    },
+    {
+      "disclosure": "D3",
+      "primary_answer": "NO",
+      "primary_confidence": 0.0,
+      "respondent_id": "167377112",
+      "secondary_answer": "YES",
+      "secondary_confidence": 0.0,
+      "target_answer": "NO"
+    },
+    {
+      "disclosure": "D1",
+      "primary_answer": "NO",
+      "primary_confidence": 0.0,
+      "respondent_id": "167377979",
+      "secondary_answer": "YES",
+      "secondary_confidence": 0.0,
+      "target_answer": "YES"
+    },
+    {
+      "disclosure": "D2",
+      "primary_answer": "NO",
+      "primary_confidence": 0.0,
+      "respondent_id": "167378043",
+      "secondary_answer": "YES",
+      "secondary_confidence": 0.0,
+      "target_answer": "YES"
+    },
+    {
+      "disclosure": "D3",
+      "primary_answer": "NO",
+      "primary_confidence": 0.0,
+      "respondent_id": "167378043",
+      "secondary_answer": "YES",
+      "secondary_confidence": 0.0,
+      "target_answer": "YES"
+    },
+    {
+      "disclosure": "D1",
+      "primary_answer": "NO",
+      "primary_confidence": 0.0,
+      "respondent_id": "167378310",
+      "secondary_answer": "YES",
+      "secondary_confidence": 0.0,
+      "target_answer": "YES"
+    },
+    {
+      "disclosure": "D2",
+      "primary_answer": "NO",
+      "primary_confidence": 0.0,
+      "respondent_id": "167378310",
+      "secondary_answer": "YES",
+      "secondary_confidence": 0.85,
+      "target_answer": "YES"
+    },
+    {
+      "disclosure": "D3",
+      "primary_answer": "NO",
+      "primary_confidence": 0.0,
+      "respondent_id": "167378310",
+      "secondary_answer": "YES",
+      "secondary_confidence": 0.85,
+      "target_answer": "YES"
+    },
+    {
+      "disclosure": "D2",
+      "primary_answer": "NO",
+      "primary_confidence": 0.0,
+      "respondent_id": "167378636",
+      "secondary_answer": "YES",
+      "secondary_confidence": 0.0,
+      "target_answer": "YES"
+    },
+    {
+      "disclosure": "D3",
+      "primary_answer": "NO",
+      "primary_confidence": 0.0,
+      "respondent_id": "167378636",
+      "secondary_answer": "YES",
+      "secondary_confidence": 0.0,
+      "target_answer": "YES"
+    },
+    {
+      "disclosure": "D3",
+      "primary_answer": "NO",
+      "primary_confidence": 0.0,
+      "respondent_id": "167378709",
+      "secondary_answer": "YES",
+      "secondary_confidence": 0.85,
+      "target_answer": "NO"
+    },
+    {
+      "disclosure": "D3",
+      "primary_answer": "NO",
+      "primary_confidence": 0.0,
+      "respondent_id": "167378946",
+      "secondary_answer": "YES",
+      "secondary_confidence": 0.85,
+      "target_answer": "NO"
+    },
+    {
+      "disclosure": "D2",
+      "primary_answer": "NO",
+      "primary_confidence": 0.0,
+      "respondent_id": "167379094",
+      "secondary_answer": "YES",
+      "secondary_confidence": 0.0,
+      "target_answer": "YES"
+    },
+    {
+      "disclosure": "D2",
+      "primary_answer": "NO",
+      "primary_confidence": 0.0,
+      "respondent_id": "167379168",
+      "secondary_answer": "YES",
+      "secondary_confidence": 0.0,
+      "target_answer": "YES"
+    },
+    {
+      "disclosure": "D2",
+      "primary_answer": "NO",
+      "primary_confidence": 0.0,
+      "respondent_id": "167379194",
+      "secondary_answer": "YES",
+      "secondary_confidence": 0.0,
+      "target_answer": "NO"
+    },
+    {
+      "disclosure": "D3",
+      "primary_answer": "NO",
+      "primary_confidence": 0.0,
+      "respondent_id": "167379194",
+      "secondary_answer": "YES",
+      "secondary_confidence": 0.85,
+      "target_answer": "NO"
+    },
+    {
+      "disclosure": "D2",
+      "primary_answer": "NO",
+      "primary_confidence": 0.0,
+      "respondent_id": "167379203",
+      "secondary_answer": "YES",
+      "secondary_confidence": 0.85,
+      "target_answer": "YES"
+    },
+    {
+      "disclosure": "D3",
+      "primary_answer": "NO",
+      "primary_confidence": 0.0,
+      "respondent_id": "167379203",
+      "secondary_answer": "YES",
+      "secondary_confidence": 0.85,
+      "target_answer": "YES"
+    },
+    {
+      "disclosure": "D3",
+      "primary_answer": "NO",
+      "primary_confidence": 0.0,
+      "respondent_id": "167379467",
+      "secondary_answer": "YES",
+      "secondary_confidence": 0.85,
+      "target_answer": "YES"
+    },
+    {
+      "disclosure": "D2",
+      "primary_answer": "NO",
+      "primary_confidence": 0.0,
+      "respondent_id": "167379492",
+      "secondary_answer": "YES",
+      "secondary_confidence": 0.0,
+      "target_answer": "NO"
+    },
+    {
+      "disclosure": "D2",
+      "primary_answer": "NO",
+      "primary_confidence": 0.0,
+      "respondent_id": "167379602",
+      "secondary_answer": "YES",
+      "secondary_confidence": 0.0,
+      "target_answer": "NO"
+    },
+    {
+      "disclosure": "D2",
+      "primary_answer": "NO",
+      "primary_confidence": 0.0,
+      "respondent_id": "167379700",
+      "secondary_answer": "YES",
+      "secondary_confidence": 0.85,
+      "target_answer": "NO"
+    },
+    {
+      "disclosure": "D3",
+      "primary_answer": "NO",
+      "primary_confidence": 0.0,
+      "respondent_id": "167379700",
+      "secondary_answer": "YES",
+      "secondary_confidence": 0.85,
+      "target_answer": "NO"
+    },
+    {
+      "disclosure": "D2",
+      "primary_answer": "NO",
+      "primary_confidence": 0.0,
+      "respondent_id": "167379947",
+      "secondary_answer": "YES",
+      "secondary_confidence": 0.85,
+      "target_answer": "YES"
+    },
+    {
+      "disclosure": "D3",
+      "primary_answer": "NO",
+      "primary_confidence": 0.0,
+      "respondent_id": "167379947",
+      "secondary_answer": "YES",
+      "secondary_confidence": 0.85,
+      "target_answer": "YES"
+    },
+    {
+      "disclosure": "D2",
+      "primary_answer": "NO",
+      "primary_confidence": 0.0,
+      "respondent_id": "167380414",
+      "secondary_answer": "YES",
+      "secondary_confidence": 0.85,
+      "target_answer": "NO"
+    },
+    {
+      "disclosure": "D3",
+      "primary_answer": "NO",
+      "primary_confidence": 0.0,
+      "respondent_id": "167380414",
+      "secondary_answer": "YES",
+      "secondary_confidence": 0.0,
+      "target_answer": "NO"
+    },
+    {
+      "disclosure": "D2",
+      "primary_answer": "NO",
+      "primary_confidence": 0.0,
+      "respondent_id": "167380647",
+      "secondary_answer": "YES",
+      "secondary_confidence": 0.85,
+      "target_answer": "NO"
+    },
+    {
+      "disclosure": "D2",
+      "primary_answer": "NO",
+      "primary_confidence": 0.0,
+      "respondent_id": "167380666",
+      "secondary_answer": "YES",
+      "secondary_confidence": 0.85,
+      "target_answer": "YES"
+    },
+    {
+      "disclosure": "D3",
+      "primary_answer": "NO",
+      "primary_confidence": 0.0,
+      "respondent_id": "167380666",
+      "secondary_answer": "YES",
+      "secondary_confidence": 0.85,
+      "target_answer": "YES"
+    },
+    {
+      "disclosure": "D3",
+      "primary_answer": "NO",
+      "primary_confidence": 0.0,
+      "respondent_id": "167380732",
+      "secondary_answer": "YES",
+      "secondary_confidence": 0.0,
+      "target_answer": "YES"
+    },
+    {
+      "disclosure": "D1",
+      "primary_answer": "NO",
+      "primary_confidence": 0.0,
+      "respondent_id": "167381275",
+      "secondary_answer": "YES",
+      "secondary_confidence": 0.0,
+      "target_answer": "YES"
+    },
+    {
+      "disclosure": "D1",
+      "primary_answer": "NO",
+      "primary_confidence": 0.0,
+      "respondent_id": "167381393",
+      "secondary_answer": "YES",
+      "secondary_confidence": 0.0,
+      "target_answer": "NO"
+    },
+    {
+      "disclosure": "D2",
+      "primary_answer": "NO",
+      "primary_confidence": 0.0,
+      "respondent_id": "167381393",
+      "secondary_answer": "YES",
+      "secondary_confidence": 0.85,
+      "target_answer": "NO"
+    },
+    {
+      "disclosure": "D3",
+      "primary_answer": "NO",
+      "primary_confidence": 0.0,
+      "respondent_id": "167381393",
+      "secondary_answer": "YES",
+      "secondary_confidence": 0.85,
+      "target_answer": "NO"
+    },
+    {
+      "disclosure": "D2",
+      "primary_answer": "NO",
+      "primary_confidence": 0.0,
+      "respondent_id": "167381565",
+      "secondary_answer": "YES",
+      "secondary_confidence": 0.85,
+      "target_answer": "YES"
+    },
+    {
+      "disclosure": "D2",
+      "primary_answer": "NO",
+      "primary_confidence": 0.0,
+      "respondent_id": "167381610",
+      "secondary_answer": "YES",
+      "secondary_confidence": 0.0,
+      "target_answer": "YES"
+    },
+    {
+      "disclosure": "D3",
+      "primary_answer": "NO",
+      "primary_confidence": 0.0,
+      "respondent_id": "167381610",
+      "secondary_answer": "YES",
+      "secondary_confidence": 0.0,
+      "target_answer": "YES"
+    },
+    {
+      "disclosure": "D3",
+      "primary_answer": "NO",
+      "primary_confidence": 0.0,
+      "respondent_id": "167381620",
+      "secondary_answer": "YES",
+      "secondary_confidence": 0.0,
+      "target_answer": "YES"
+    },
+    {
+      "disclosure": "D1",
+      "primary_answer": "NO",
+      "primary_confidence": 0.0,
+      "respondent_id": "167381688",
+      "secondary_answer": "YES",
+      "secondary_confidence": 0.0,
+      "target_answer": "YES"
+    },
+    {
+      "disclosure": "D2",
+      "primary_answer": "NO",
+      "primary_confidence": 0.0,
+      "respondent_id": "167381688",
+      "secondary_answer": "YES",
+      "secondary_confidence": 0.85,
+      "target_answer": "YES"
+    },
+    {
+      "disclosure": "D2",
+      "primary_answer": "NO",
+      "primary_confidence": 0.0,
+      "respondent_id": "167381883",
+      "secondary_answer": "YES",
+      "secondary_confidence": 0.0,
+      "target_answer": "NO"
+    },
+    {
+      "disclosure": "D3",
+      "primary_answer": "NO",
+      "primary_confidence": 0.0,
+      "respondent_id": "167381883",
+      "secondary_answer": "YES",
+      "secondary_confidence": 0.0,
+      "target_answer": "NO"
+    },
+    {
+      "disclosure": "D2",
+      "primary_answer": "NO",
+      "primary_confidence": 0.0,
+      "respondent_id": "167382134",
+      "secondary_answer": "YES",
+      "secondary_confidence": 0.85,
+      "target_answer": "YES"
+    },
+    {
+      "disclosure": "D3",
+      "primary_answer": "NO",
+      "primary_confidence": 0.0,
+      "respondent_id": "167382134",
+      "secondary_answer": "YES",
+      "secondary_confidence": 0.85,
+      "target_answer": "YES"
+    },
+    {
+      "disclosure": "D1",
+      "primary_answer": "NO",
+      "primary_confidence": 0.0,
+      "respondent_id": "167382542",
+      "secondary_answer": "YES",
+      "secondary_confidence": 0.0,
+      "target_answer": "YES"
+    },
+    {
+      "disclosure": "D2",
+      "primary_answer": "NO",
+      "primary_confidence": 0.0,
+      "respondent_id": "167382649",
+      "secondary_answer": "YES",
+      "secondary_confidence": 0.0,
+      "target_answer": "YES"
+    },
+    {
+      "disclosure": "D2",
+      "primary_answer": "NO",
+      "primary_confidence": 0.0,
+      "respondent_id": "167382780",
+      "secondary_answer": "YES",
+      "secondary_confidence": 0.0,
+      "target_answer": "YES"
+    },
+    {
+      "disclosure": "D1",
+      "primary_answer": "NO",
+      "primary_confidence": 0.0,
+      "respondent_id": "167383347",
+      "secondary_answer": "YES",
+      "secondary_confidence": 0.0,
+      "target_answer": "NO"
+    },
+    {
+      "disclosure": "D1",
+      "primary_answer": "NO",
+      "primary_confidence": 0.0,
+      "respondent_id": "167384722",
+      "secondary_answer": "YES",
+      "secondary_confidence": 0.0,
+      "target_answer": "YES"
+    },
+    {
+      "disclosure": "D2",
+      "primary_answer": "NO",
+      "primary_confidence": 0.0,
+      "respondent_id": "167384722",
+      "secondary_answer": "YES",
+      "secondary_confidence": 0.85,
+      "target_answer": "YES"
+    },
+    {
+      "disclosure": "D3",
+      "primary_answer": "NO",
+      "primary_confidence": 0.0,
+      "respondent_id": "167384722",
+      "secondary_answer": "YES",
+      "secondary_confidence": 0.85,
+      "target_answer": "YES"
+    },
+    {
+      "disclosure": "D3",
+      "primary_answer": "NO",
+      "primary_confidence": 0.0,
+      "respondent_id": "167385229",
+      "secondary_answer": "YES",
+      "secondary_confidence": 0.85,
+      "target_answer": "NO"
+    },
+    {
+      "disclosure": "D1",
+      "primary_answer": "NO",
+      "primary_confidence": 0.0,
+      "respondent_id": "167385535",
+      "secondary_answer": "YES",
+      "secondary_confidence": 0.0,
+      "target_answer": "YES"
+    },
+    {
+      "disclosure": "D2",
+      "primary_answer": "NO",
+      "primary_confidence": 0.0,
+      "respondent_id": "167386484",
+      "secondary_answer": "YES",
+      "secondary_confidence": 0.0,
+      "target_answer": "YES"
+    },
+    {
+      "disclosure": "D3",
+      "primary_answer": "NO",
+      "primary_confidence": 0.0,
+      "respondent_id": "167386484",
+      "secondary_answer": "YES",
+      "secondary_confidence": 0.85,
+      "target_answer": "YES"
+    },
+    {
+      "disclosure": "D2",
+      "primary_answer": "NO",
+      "primary_confidence": 0.0,
+      "respondent_id": "167386542",
+      "secondary_answer": "YES",
+      "secondary_confidence": 0.0,
+      "target_answer": "NO"
+    },
+    {
+      "disclosure": "D3",
+      "primary_answer": "NO",
+      "primary_confidence": 0.0,
+      "respondent_id": "167386542",
+      "secondary_answer": "YES",
+      "secondary_confidence": 0.85,
+      "target_answer": "NO"
+    },
+    {
+      "disclosure": "D2",
+      "primary_answer": "NO",
+      "primary_confidence": 0.0,
+      "respondent_id": "167386838",
+      "secondary_answer": "YES",
+      "secondary_confidence": 0.0,
+      "target_answer": "NO"
+    },
+    {
+      "disclosure": "D3",
+      "primary_answer": "NO",
+      "primary_confidence": 0.0,
+      "respondent_id": "167386838",
+      "secondary_answer": "YES",
+      "secondary_confidence": 0.85,
+      "target_answer": "NO"
+    }
+  ],
+  "consensus": {
+    "accuracy": 0.5469879518072289,
+    "balanced_accuracy": 0.5495772750499373,
+    "class_f1": {
+      "NO": {
+        "f1": 0.6654804270462633,
+        "support": 206
+      },
+      "YES": {
+        "f1": 0.29850746268656714,
+        "support": 209
+      }
+    },
+    "macro_f1": 0.4819939448664152,
+    "mean_confidence": 0.02253012048192771,
+    "n": 415,
+    "prediction_distribution": {
+      "NO": 356,
+      "YES": 59
+    }
+  },
+  "n_pairs": 512,
+  "n_primary_rows": 512,
+  "n_secondary_rows": 512,
+  "per_disclosure": {
+    "D0": {
+      "agreement_rate": 1.0,
+      "confidence_tiebreak": {
+        "accuracy": 0.484375,
+        "balanced_accuracy": 0.5,
+        "class_f1": {
+          "NO": {
+            "f1": 0.6526315789473685,
+            "support": 62
+          },
+          "YES": {
+            "f1": 0.0,
+            "support": 66
+          }
+        },
+        "macro_f1": 0.3263157894736842,
+        "mean_confidence": 0.0,
+        "n": 128,
+        "prediction_distribution": {
+          "NO": 128
+        }
+      },
+      "conflict_rate": 0.0,
+      "consensus": {
+        "accuracy": 0.484375,
+        "balanced_accuracy": 0.5,
+        "class_f1": {
+          "NO": {
+            "f1": 0.6526315789473685,
+            "support": 62
+          },
+          "YES": {
+            "f1": 0.0,
+            "support": 66
+          }
+        },
+        "macro_f1": 0.3263157894736842,
+        "mean_confidence": 0.0,
+        "n": 128,
+        "prediction_distribution": {
+          "NO": 128
+        }
+      },
+      "n_pairs": 128,
+      "primary": {
+        "accuracy": 0.484375,
+        "balanced_accuracy": 0.5,
+        "class_f1": {
+          "NO": {
+            "f1": 0.6526315789473685,
+            "support": 62
+          },
+          "YES": {
+            "f1": 0.0,
+            "support": 66
+          }
+        },
+        "macro_f1": 0.3263157894736842,
+        "mean_confidence": 0.0,
+        "n": 128,
+        "prediction_distribution": {
+          "NO": 128
+        }
+      },
+      "secondary": {
+        "accuracy": 0.484375,
+        "balanced_accuracy": 0.5,
+        "class_f1": {
+          "NO": {
+            "f1": 0.6526315789473685,
+            "support": 62
+          },
+          "YES": {
+            "f1": 0.0,
+            "support": 66
+          }
+        },
+        "macro_f1": 0.3263157894736842,
+        "mean_confidence": 0.0,
+        "n": 128,
+        "prediction_distribution": {
+          "NO": 128
+        }
+      }
+    },
+    "D1": {
+      "agreement_rate": 0.8359375,
+      "confidence_tiebreak": {
+        "accuracy": 0.4921875,
+        "balanced_accuracy": 0.5075757575757576,
+        "class_f1": {
+          "NO": {
+            "f1": 0.656084656084656,
+            "support": 62
+          },
+          "YES": {
+            "f1": 0.029850746268656716,
+            "support": 66
+          }
+        },
+        "macro_f1": 0.34296770117665637,
+        "mean_confidence": 0.0,
+        "n": 128,
+        "prediction_distribution": {
+          "NO": 127,
+          "YES": 1
+        }
+      },
+      "conflict_rate": 0.1640625,
+      "consensus": {
+        "accuracy": 0.5327102803738317,
+        "balanced_accuracy": 0.5098039215686274,
+        "class_f1": {
+          "NO": {
+            "f1": 0.691358024691358,
+            "support": 56
+          },
+          "YES": {
+            "f1": 0.038461538461538464,
+            "support": 51
+          }
+        },
+        "macro_f1": 0.3649097815764482,
+        "mean_confidence": 0.0,
+        "n": 107,
+        "prediction_distribution": {
+          "NO": 106,
+          "YES": 1
+        }
+      },
+      "n_pairs": 128,
+      "primary": {
+        "accuracy": 0.4921875,
+        "balanced_accuracy": 0.5075757575757576,
+        "class_f1": {
+          "NO": {
+            "f1": 0.656084656084656,
+            "support": 62
+          },
+          "YES": {
+            "f1": 0.029850746268656716,
+            "support": 66
+          }
+        },
+        "macro_f1": 0.34296770117665637,
+        "mean_confidence": 0.0,
+        "n": 128,
+        "prediction_distribution": {
+          "NO": 127,
+          "YES": 1
+        }
+      },
+      "secondary": {
+        "accuracy": 0.5625,
+        "balanced_accuracy": 0.5728250244379276,
+        "class_f1": {
+          "NO": {
+            "f1": 0.6666666666666666,
+            "support": 62
+          },
+          "YES": {
+            "f1": 0.36363636363636365,
+            "support": 66
+          }
+        },
+        "macro_f1": 0.5151515151515151,
+        "mean_confidence": 0.0,
+        "n": 128,
+        "prediction_distribution": {
+          "NO": 106,
+          "YES": 22
+        }
+      }
+    },
+    "D2": {
+      "agreement_rate": 0.6953125,
+      "confidence_tiebreak": {
+        "accuracy": 0.59375,
+        "balanced_accuracy": 0.5987292277614858,
+        "class_f1": {
+          "NO": {
+            "f1": 0.6438356164383562,
+            "support": 62
+          },
+          "YES": {
+            "f1": 0.5272727272727272,
+            "support": 66
+          }
+        },
+        "macro_f1": 0.5855541718555417,
+        "mean_confidence": 0.126171875,
+        "n": 128,
+        "prediction_distribution": {
+          "NO": 84,
+          "YES": 44
+        }
+      },
+      "conflict_rate": 0.3046875,
+      "consensus": {
+        "accuracy": 0.6067415730337079,
+        "balanced_accuracy": 0.6047979797979798,
+        "class_f1": {
+          "NO": {
+            "f1": 0.6666666666666666,
+            "support": 45
+          },
+          "YES": {
+            "f1": 0.5205479452054794,
+            "support": 44
+          }
+        },
+        "macro_f1": 0.593607305936073,
+        "mean_confidence": 0.038202247191011236,
+        "n": 89,
+        "prediction_distribution": {
+          "NO": 60,
+          "YES": 29
+        }
+      },
+      "n_pairs": 128,
+      "primary": {
+        "accuracy": 0.5546875,
+        "balanced_accuracy": 0.5632942326490714,
+        "class_f1": {
+          "NO": {
+            "f1": 0.6459627329192547,
+            "support": 62
+          },
+          "YES": {
+            "f1": 0.4,
+            "support": 66
+          }
+        },
+        "macro_f1": 0.5229813664596273,
+        "mean_confidence": 0.0265625,
+        "n": 128,
+        "prediction_distribution": {
+          "NO": 99,
+          "YES": 29
+        }
+      },
+      "secondary": {
+        "accuracy": 0.59375,
+        "balanced_accuracy": 0.5928641251221897,
+        "class_f1": {
+          "NO": {
+            "f1": 0.5737704918032787,
+            "support": 62
+          },
+          "YES": {
+            "f1": 0.6119402985074627,
+            "support": 66
+          }
+        },
+        "macro_f1": 0.5928553951553707,
+        "mean_confidence": 0.21328125,
+        "n": 128,
+        "prediction_distribution": {
+          "NO": 60,
+          "YES": 68
+        }
+      }
+    },
+    "D3": {
+      "agreement_rate": 0.7109375,
+      "confidence_tiebreak": {
+        "accuracy": 0.5625,
+        "balanced_accuracy": 0.565982404692082,
+        "class_f1": {
+          "NO": {
+            "f1": 0.6,
+            "support": 62
+          },
+          "YES": {
+            "f1": 0.5172413793103449,
+            "support": 66
+          }
+        },
+        "macro_f1": 0.5586206896551724,
+        "mean_confidence": 0.1859375,
+        "n": 128,
+        "prediction_distribution": {
+          "NO": 78,
+          "YES": 50
+        }
+      },
+      "conflict_rate": 0.2890625,
+      "consensus": {
+        "accuracy": 0.5934065934065934,
+        "balanced_accuracy": 0.6036821705426356,
+        "class_f1": {
+          "NO": {
+            "f1": 0.6476190476190476,
+            "support": 43
+          },
+          "YES": {
+            "f1": 0.5194805194805194,
+            "support": 48
+          }
+        },
+        "macro_f1": 0.5835497835497836,
+        "mean_confidence": 0.06538461538461539,
+        "n": 91,
+        "prediction_distribution": {
+          "NO": 62,
+          "YES": 29
+        }
+      },
+      "n_pairs": 128,
+      "primary": {
+        "accuracy": 0.5703125,
+        "balanced_accuracy": 0.5789345063538612,
+        "class_f1": {
+          "NO": {
+            "f1": 0.6583850931677019,
+            "support": 62
+          },
+          "YES": {
+            "f1": 0.42105263157894735,
+            "support": 66
+          }
+        },
+        "macro_f1": 0.5397188623733247,
+        "mean_confidence": 0.046484375,
+        "n": 128,
+        "prediction_distribution": {
+          "NO": 99,
+          "YES": 29
+        }
+      },
+      "secondary": {
+        "accuracy": 0.5625,
+        "balanced_accuracy": 0.5620723362658846,
+        "class_f1": {
+          "NO": {
+            "f1": 0.5483870967741935,
+            "support": 62
+          },
+          "YES": {
+            "f1": 0.5757575757575758,
+            "support": 66
+          }
+        },
+        "macro_f1": 0.5620723362658846,
+        "mean_confidence": 0.30546875,
+        "n": 128,
+        "prediction_distribution": {
+          "NO": 62,
+          "YES": 66
+        }
+      }
+    }
+  },
+  "primary": {
+    "accuracy": 0.525390625,
+    "balanced_accuracy": 0.5374511241446726,
+    "class_f1": {
+      "NO": {
+        "f1": 0.6533523537803139,
+        "support": 248
+      },
+      "YES": {
+        "f1": 0.2476780185758514,
+        "support": 264
+      }
+    },
+    "macro_f1": 0.4505151861780826,
+    "mean_confidence": 0.01826171875,
+    "n": 512,
+    "prediction_distribution": {
+      "NO": 453,
+      "YES": 59
+    }
+  },
+  "primary_predictions": "outputs/scratch/protocol_fix_limit128/qwen35_4b_strict_yes_no_limit128.jsonl",
+  "secondary": {
+    "accuracy": 0.55078125,
+    "balanced_accuracy": 0.5569403714565004,
+    "class_f1": {
+      "NO": {
+        "f1": 0.6192052980132451,
+        "support": 248
+      },
+      "YES": {
+        "f1": 0.4523809523809524,
+        "support": 264
+      }
+    },
+    "macro_f1": 0.5357931251970988,
+    "mean_confidence": 0.12968749999999998,
+    "n": 512,
+    "prediction_distribution": {
+      "NO": 356,
+      "YES": 156
+    }
+  },
+  "secondary_predictions": "outputs/scratch/protocol_fix_limit128/qwen35_4b_strict_no_yes_limit128.jsonl"
+}

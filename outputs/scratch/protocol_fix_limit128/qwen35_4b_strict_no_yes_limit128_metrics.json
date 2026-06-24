@@ -1,0 +1,99 @@
+{
+  "metrics": [
+    {
+      "accuracy": 0.484375,
+      "balanced_accuracy": 0.5,
+      "class_f1": {
+        "NO": {
+          "f1": 0.6526315789473685,
+          "support": 62
+        },
+        "YES": {
+          "f1": 0.0,
+          "support": 66
+        }
+      },
+      "disclosure": "D0",
+      "macro_f1": 0.3263157894736842,
+      "mean_confidence": 0.0,
+      "model_id": "Qwen3.5-4B-no_yes",
+      "n": 128,
+      "prediction_distribution": {
+        "NO": 128
+      },
+      "regime": "protocol_fix_no_yes_limit128"
+    },
+    {
+      "accuracy": 0.5625,
+      "balanced_accuracy": 0.5728250244379276,
+      "class_f1": {
+        "NO": {
+          "f1": 0.6666666666666666,
+          "support": 62
+        },
+        "YES": {
+          "f1": 0.36363636363636365,
+          "support": 66
+        }
+      },
+      "disclosure": "D1",
+      "macro_f1": 0.5151515151515151,
+      "mean_confidence": 0.0,
+      "model_id": "Qwen3.5-4B-no_yes",
+      "n": 128,
+      "prediction_distribution": {
+        "NO": 106,
+        "YES": 22
+      },
+      "regime": "protocol_fix_no_yes_limit128"
+    },
+    {
+      "accuracy": 0.59375,
+      "balanced_accuracy": 0.5928641251221897,
+      "class_f1": {
+        "NO": {
+          "f1": 0.5737704918032787,
+          "support": 62
+        },
+        "YES": {
+          "f1": 0.6119402985074627,
+          "support": 66
+        }
+      },
+      "disclosure": "D2",
+      "macro_f1": 0.5928553951553707,
+      "mean_confidence": 0.21328125,
+      "model_id": "Qwen3.5-4B-no_yes",
+      "n": 128,
+      "prediction_distribution": {
+        "NO": 60,
+        "YES": 68
+      },
+      "regime": "protocol_fix_no_yes_limit128"
+    },
+    {
+      "accuracy": 0.5625,
+      "balanced_accuracy": 0.5620723362658846,
+      "class_f1": {
+        "NO": {
+          "f1": 0.5483870967741935,
+          "support": 62
+        },
+        "YES": {
+          "f1": 0.5757575757575758,
+          "support": 66
+        }
+      },
+      "disclosure": "D3",
+      "macro_f1": 0.5620723362658846,
+      "mean_confidence": 0.30546875,
+      "model_id": "Qwen3.5-4B-no_yes",
+      "n": 128,
+      "prediction_distribution": {
+        "NO": 62,
+        "YES": 66
+      },
+      "regime": "protocol_fix_no_yes_limit128"
+    }
+  ]
+}

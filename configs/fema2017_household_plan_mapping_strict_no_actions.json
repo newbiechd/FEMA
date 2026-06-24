@@ -1,0 +1,79 @@
+{
+  "respondent_id": "MOTHERLODE_ID",
+  "target_answer": "B4",
+  "target_question": {
+    "id": "household_emergency_plan",
+    "text": "Has this respondent's household developed and discussed an emergency plan that includes instructions for household members about where to go and what to do in the event of a local disaster?",
+    "type": "binary",
+    "allowed_answers": [
+      "YES",
+      "NO"
+    ]
+  },
+  "disclosures": {
+    "D0": [
+      "QNSC6",
+      "QNSC7",
+      "RESPONDENT_LANGUAGE",
+      "QNSB",
+      "QNSC",
+      "QNSD"
+    ],
+    "D1": [
+      "D2",
+      "D8",
+      "D5",
+      "D6",
+      "D6A",
+      "D15",
+      "D13",
+      "D14",
+      "MONTHLY_INCOME",
+      "INCOME",
+      "Age_Final"
+    ],
+    "D2": [
+      "A1",
+      "B1_1REC",
+      "B1_2_T_C01",
+      "B1_3_T_C01",
+      "B10",
+      "GENEXP1",
+      "GENEXP11",
+      "C1",
+      "C2"
+    ],
+    "D3": [
+      "D4A",
+      "D4B",
+      "D7",
+      "D9",
+      "HAZPROF1",
+      "ZIPMATCH"
+    ]
+  },
+  "skip_target_answers": [
+    "(DK)",
+    "(Refused)"
+  ],
+  "name": "fema2017_household_plan_strict_no_actions",
+  "ablation_policy": {
+    "target": "B4",
+    "base_mapping": "configs/fema2017_household_plan_mapping_clean.json",
+    "removed_target_adjacent_raw_predictors_from_d2": {
+      "B3A": "raw preparedness action / drill behavior; target-adjacent",
+      "B3B": "raw preparedness action / drill behavior; target-adjacent",
+      "B3C": "raw preparedness action / drill behavior; target-adjacent",
+      "B3D": "raw preparedness action / drill behavior; target-adjacent",
+      "B8": "raw alert/warning preparedness knowledge; target-adjacent",
+      "B9": "raw emergency supplies indicator; target-adjacent",
+      "B9_1": "raw emergency supplies follow-up; target-adjacent"
+    },
+    "retained_d2_predictor_classes": [
+      "hazard concern or exposure",
+      "insurance / financial resource context",
+      "general disaster experience",
+      "information and communication context"
+    ]
+  }
+}

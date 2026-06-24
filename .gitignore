@@ -1,0 +1,12 @@
+.venv/
+__pycache__/
+*.py[cod]
+.env
+outputs/*.jsonl
+outputs/*.json
+.cache/
+hf_cache/
+models/modelscope/
+data/raw/*
+data/processed/*
+!data/raw/respondents.example.csv
